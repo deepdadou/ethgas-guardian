@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+.DS_Store
+.env
+*.log
+.npm
+.eslintcache
+.idea/
+.vscode/
